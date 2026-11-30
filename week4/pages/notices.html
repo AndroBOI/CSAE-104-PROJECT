@@ -4,14 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Notices | University of Luzon Notice Board</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="../styles/styles.css" />
   </head>
 
-  <body>
+  <body data-base="../">
     <div class="top-bar">
       <div class="container top-bar-content">
         <p>University of Luzon, Dagupan City</p>
-        <p>Official Campus Notice Board</p>
+        <p>
+          Official Campus Notice Board |
+          <span id="authUser">Guest</span> |
+          <a id="authNavLink" href="signin.html?screen=login">Sign In</a>
+        </p>
       </div>
     </div>
 
@@ -19,7 +23,7 @@
       <div class="container header-content">
         <img
           class="logo"
-          src="images/ul-logo.png"
+          src="../images/ul-logo.png"
           alt="University of Luzon logo"
         />
         <div>
@@ -31,7 +35,7 @@
 
     <nav>
       <div class="container nav-content">
-        <a href="week3.html">Home</a>
+        <a href="../week4.html">Home</a>
         <a class="active" href="notices.html">Notices</a>
         <a href="post-notice.html">Post Notice</a>
         <a href="about.html">About</a>
@@ -150,7 +154,6 @@
         </aside>
       </div>
     </section>
-
     <footer>
       <div class="container footer-content">
         <div class="footer-box">
@@ -160,7 +163,7 @@
         </div>
         <div class="footer-box">
           <h3>Quick Links</h3>
-          <a href="week3.html">Home</a>
+          <a href="../week4.html">Home</a>
           <a href="notices.html">Notices</a>
           <a href="post-notice.html">Post Notice</a>
           <a href="about.html">About</a>
@@ -176,5 +179,7 @@
         &copy; 2027 University of Luzon, Dagupan City. All Rights Reserved.
       </div>
     </footer>
+
+    <script src="../scripts/app.js"></script>
   </body>
 </html>

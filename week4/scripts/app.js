@@ -83,7 +83,7 @@ if (mainSite) {
     setTimeout(() => {
       reveal();
       sessionStorage.setItem("siteEntered", "1");
-    }, 2000);
+    }, 100);
   }
 } else if (document.querySelector("#login")) {
   const user = getCurrentUser();

@@ -74,6 +74,9 @@ header {
 nav {
   background-color: #7a1f1f;
   border-bottom: 3px solid #f2b705;
+  display: flex;
+
+
 }
 
 .nav-content {
@@ -659,4 +662,11 @@ footer {
   color: inherit;
   font-weight: bold;
   text-decoration: underline;
+}
+
+.search-bar {
+  margin-right: 2.25rem;
+  margin-top: 20px;
+  width: 250px;
+  
 }

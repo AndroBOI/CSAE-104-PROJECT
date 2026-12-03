@@ -1,170 +1,232 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home | University of Luzon Notice Board</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Campus Notices | East Central Elementary School</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-
   <body>
-    <div class="top-bar">
-      <div class="container top-bar-content">
-        <p>University of Luzon, Dagupan City</p>
-        <p>Official Campus Notice Board</p>
-      </div>
-    </div>
-
-    <header>
-      <div class="container header-content">
+    <header id="top">
+      <div class="header-top">
         <img
+          src="../images/east-central-logo.png"
+          alt="East Central Elementary School logo"
           class="logo"
-          src="images/ul-logo.png"
-          alt="University of Luzon logo"
         />
-        <div>
-          <p class="school-name">University of Luzon</p>
-          <p class="school-place">Dagupan City</p>
+        <div class="school-name">
+          <h1>Campus Notices</h1>
+          <p>East Central Elementary School</p>
         </div>
       </div>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#notices">Notices</a></li>
+          <li><a href="#deadlines">Deadlines</a></li>
+          <li><a href="#submit">Post a notice</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <nav>
-      <div class="container nav-content">
-        <a class="active" href="week3.html">Home</a>
-        <a href="pages/notices.html">Notices</a>
-        <a href="pages/post-notice.html">Post Notice</a>
-        <a href="pages/about.html">About</a>
-        <a href="pages/contact.html">Contact</a>
-      </div>
-    </nav>
-
     <section class="hero">
-      <div class="container hero-content">
-        <div class="hero-text">
-          <p class="small-title">Campus Notice Board</p>
-          <h1>Stay informed. Stay connected.</h1>
-          <p class="hero-paragraph">
-            Read the latest announcements and post notices for students,
-            faculty, and staff, all in one place.
+      <div class="hero-text">
+        <p class="kicker">Since 1932</p>
+        <h2>Welcome to East Central Elementary School</h2>
+        <p>
+          Stay updated with the latest announcements, events and important dates
+          for our pupils, parents and teachers.
+        </p>
+        <a class="button" href="#notices">Read the latest notices</a>
+      </div>
+    </section>
+
+    <main>
+      <section id="values" class="values">
+        <h2>Our core values</h2>
+        <ul>
+          <li>Maka-Diyos</li>
+          <li>Makatao</li>
+          <li>Makakalikasan</li>
+          <li>Makabansa</li>
+        </ul>
+      </section>
+
+      <section id="notices">
+        <p class="kicker">Announcements</p>
+        <h2>Latest notices</h2>
+
+        <div class="notices">
+          <article class="notice featured academic">
+            <h3>Library hours extended</h3>
+            <p class="meta">
+              <time datetime="2026-10-12">12 October 2026</time> ·
+              <span class="tag tag-academic">Academic</span>
+            </p>
+            <p>The library stays open until 5 PM during examination week.</p>
+          </article>
+
+          <article class="notice event">
+            <h3>Quiz bee registration open</h3>
+            <p class="meta">
+              <time datetime="2026-10-15">15 October 2026</time> ·
+              <span class="tag tag-event">Event</span>
+            </p>
+            <p>Pupils may now register for the annual school quiz bee.</p>
+          </article>
+
+          <article class="notice general">
+            <h3>Enrolment reminder</h3>
+            <p class="meta">
+              <time datetime="2026-10-18">18 October 2026</time> ·
+              <span class="tag tag-general">General</span>
+            </p>
+            <p>
+              Please settle your clearance and consult your adviser before the
+              enrolment period ends.
+            </p>
+          </article>
+
+          <article class="notice event">
+            <h3>Nutrition Month activities</h3>
+            <p class="meta">
+              <time datetime="2026-10-20">20 October 2026</time> ·
+              <span class="tag tag-event">Event</span>
+            </p>
+            <p>
+              Join the poster-making and healthy food contests happening this
+              week.
+            </p>
+          </article>
+
+          <article class="notice general">
+            <h3>Parent-teacher meeting</h3>
+            <p class="meta">
+              <time datetime="2026-10-22">22 October 2026</time> ·
+              <span class="tag tag-general">General</span>
+            </p>
+            <p>
+              Parents are invited to the school gym on Saturday morning to
+              receive report cards.
+            </p>
+          </article>
+
+          <article class="notice academic">
+            <h3>Remedial reading classes</h3>
+            <p class="meta">
+              <time datetime="2026-10-25">25 October 2026</time> ·
+              <span class="tag tag-academic">Academic</span>
+            </p>
+            <p>
+              Reading classes for Grades 1 to 3 start next Monday after
+              dismissal.
+            </p>
+          </article>
+
+          <article class="notice event">
+            <h3>Science fair showcase</h3>
+            <p class="meta">
+              <time datetime="2026-10-28">28 October 2026</time> ·
+              <span class="tag tag-event">Event</span>
+            </p>
+            <p>
+              Pupils will present their science projects in the school
+              quadrangle this Friday.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="submit">
+        <p class="kicker">Share news</p>
+        <h2>Post a notice</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="title">Title</label>
+            <input
+              type="text"
+              id="title"
+              name="title"
+              required
+              maxlength="100"
+            />
           </p>
-          <div class="hero-buttons">
-            <a class="btn" href="notices.html">Read Notices</a>
-            <a class="btn btn-light" href="post-notice.html">Post a Notice</a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <img
-            class="campus-image"
-            src="images/ul-campus.jpg"
-            alt="University of Luzon campus"
-          />
-        </div>
+          <p>
+            <label for="category">Category</label>
+            <select id="category" name="category">
+              <option value="academic">Academic</option>
+              <option value="event">Event</option>
+              <option value="general">General</option>
+            </select>
+          </p>
+          <p>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" />
+          </p>
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </p>
+          <p>
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" required />
+          </p>
+          <button type="submit">Post notice</button>
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <nav aria-label="Quick links" class="side-nav">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="#notices">Latest notices</a></li>
+          <li><a href="#submit">Post a notice</a></li>
+          <li><a href="#deadlines">Upcoming deadlines</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </nav>
+
+      <div id="deadlines">
+        <h2>Upcoming deadlines</h2>
+
+        <h3>Categories</h3>
+        <ul class="categories">
+          <li>Academic</li>
+          <li>Event</li>
+          <li>General</li>
+        </ul>
+
+        <table>
+          <caption>
+            Deadlines this month
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Activity</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Enrolment ends</td>
+              <td>20 January</td>
+            </tr>
+            <tr>
+              <td>Quiz bee registration</td>
+              <td>25 January</td>
+            </tr>
+            <tr>
+              <td>Submission of grades</td>
+              <td>30 January</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
-    </section>
-
-    <section class="quick-links">
-      <div class="container quick-links-content">
-        <a class="quick-card" href="notices.html">
-          <h3>Latest Notices</h3>
-          <p>See what is new on campus.</p>
-        </a>
-        <a class="quick-card" href="post-notice.html">
-          <h3>Post a Notice</h3>
-          <p>Share an announcement.</p>
-        </a>
-        <a class="quick-card" href="about.html">
-          <h3>About</h3>
-          <p>Learn about this board.</p>
-        </a>
-        <a class="quick-card" href="contact.html">
-          <h3>Contact</h3>
-          <p>Get in touch with us.</p>
-        </a>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title">Recent Notices</h2>
-
-        <div class="notice-list">
-          <div class="notice">
-            <div class="notice-date">
-              <span class="day">25</span>
-              <span class="month">Nov</span>
-            </div>
-            <div class="notice-info">
-              <span class="tag">General</span>
-              <h3>General Announcement</h3>
-              <p>
-                This is a sample notice. Posted announcements will appear here
-                with their title, category, and date.
-              </p>
-            </div>
-          </div>
-
-          <div class="notice">
-            <div class="notice-date">
-              <span class="day">24</span>
-              <span class="month">Nov</span>
-            </div>
-            <div class="notice-info">
-              <span class="tag">Academics</span>
-              <h3>Academic Reminder</h3>
-              <p>
-                This is a sample notice. Students are advised to check their
-                department for official updates.
-              </p>
-            </div>
-          </div>
-
-          <div class="notice">
-            <div class="notice-date">
-              <span class="day">23</span>
-              <span class="month">Nov</span>
-            </div>
-            <div class="notice-info">
-              <span class="tag">Events</span>
-              <h3>Campus Activity Update</h3>
-              <p>
-                This is a sample notice. Information about campus activities
-                will be shared here.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="center">
-          <a class="btn" href="notices.html">View All Notices</a>
-        </div>
-      </div>
-    </section>
+    </aside>
 
     <footer>
-      <div class="container footer-content">
-        <div class="footer-box">
-          <h3>University of Luzon</h3>
-          <p>Dagupan City</p>
-          <p>Campus Notice Board</p>
-        </div>
-        <div class="footer-box">
-          <h3>Quick Links</h3>
-          <a href="week3.html">Home</a>
-          <a href="notices.html">Notices</a>
-          <a href="post-notice.html">Post Notice</a>
-          <a href="about.html">About</a>
-          <a href="contact.html">Contact</a>
-        </div>
-        <div class="footer-box">
-          <h3>Contact</h3>
-          <p>info@example.com</p>
-          <p>(000) 000-0000</p>
-        </div>
-      </div>
-      <div class="copyright">
-        &copy; 2027 University of Luzon, Dagupan City. All Rights Reserved.
-      </div>
+      <p>East Central Elementary School</p>
+      <p>Since 1932</p>
     </footer>
   </body>
 </html>

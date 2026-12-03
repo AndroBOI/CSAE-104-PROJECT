@@ -1,207 +1,234 @@
+:root {
+  --navy: #1b266b;
+  --yellow: #f9df3b;
+  --flag-blue: #2d66a8;
+  --flag-red: #c8282e;
+  --white: #ffffff;
+  --green: #437b39;
+  --tan: #b3884d;
+  --charcoal: #1f2124;
+  --brown: #52301c;
+  --silver: #bcc3cc;
+  --page: #f1f3f6;
+  --surface: #ffffff;
+  --muted: #555b63;
+  --radius: 8px;
+}
+
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background-color: #f1f4f8;
-  color: #333333;
-  line-height: 1.6;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+  background: var(--page);
+  color: var(--charcoal);
 }
 
-.first-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  padding: 20px 30px;
-  background-color: white;
-  border-bottom: 4px solid #173d75;
+/* Header */
+header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1rem 1.5rem 0 1.5rem;
+  border-bottom: 5px solid var(--yellow);
 }
 
-.university-short {
-  color: #173d75;
-  font-size: 28px;
-  letter-spacing: 2px;
+.header-top {
+  padding-bottom: 1rem;
 }
 
-.university-name {
-  color: #173d75;
-  font-size: 20px;
-  font-weight: normal;
-  text-align: right;
+.logo {
+  width: 5rem;
+  height: 5rem;
+  vertical-align: middle;
+  margin-right: 1rem;
 }
 
-main {
-  flex: 1;
-  display: flex;
-  padding: 25px 30px;
+.school-name {
+  display: inline-block;
+  vertical-align: middle;
 }
 
-.main-content {
-  flex: 1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
-  gap: 25px;
+.school-name h1 {
+  margin: 0;
+  font-size: 1.75rem;
 }
-
-.navigation {
-  width: 200px;
-  background-color: #173d75;
-  padding: 20px 15px;
-  border-radius: 8px;
-}
-
-.paths {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  list-style: none;
-}
-
-.paths a {
-  display: block;
-  color: white;
-  text-decoration: none;
-  font-size: 16px;
+.school-name p {
+  margin: 0;
+  color: var(--yellow);
   font-weight: bold;
-  padding: 10px 12px;
-  border-radius: 5px;
 }
 
-.paths a:hover {
-  background-color: #2a5298;
+/* Nav */
+nav {
+  background: var(--flag-blue);
+  margin: 0 -1.5rem;
+  padding: 0 1.5rem;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+nav a {
+  display: inline-block;
+  padding: 0.75rem 0;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+  color: var(--yellow);
 }
 
-.wrapper {
-  flex: 1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
-  gap: 25px;
-  min-width: 300px;
+/* Main */
+main {
+  max-width: 45rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
 }
 
-.middle-section {
-  flex: 2;
-  min-width: 300px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  padding: 25px;
-  background-color: white;
-  border: 1px solid #dce3ec;
-  border-radius: 8px;
-  box-shadow: 0px 2px 6px #d5dbe4;
+section {
+  background: var(--surface);
+  border: 1px solid var(--silver);
+  border-top: 4px solid var(--navy);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
 }
 
-.section-title {
-  color: #173d75;
-  font-size: 26px;
-  border-bottom: 2px solid #dce3ec;
-  padding-bottom: 12px;
+h2 {
+  margin-top: 0;
+  color: var(--navy);
+  border-bottom: 2px solid var(--yellow);
+  padding-bottom: 0.5rem;
 }
 
-.middle {
-  flex: 1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 20px;
+h3 {
+  color: var(--flag-blue);
+}
+a {
+  color: var(--flag-blue);
 }
 
-.paragraph {
-  flex: 1;
-  min-width: 200px;
-  font-size: 16px;
-  line-height: 1.7;
-}
-
-.dmmmsu-image {
-  flex: 1;
-  min-width: 200px;
+/* Welcome */
+.welcome-image {
+  display: block;
   max-width: 100%;
   height: auto;
-  border-radius: 8px;
+  margin-bottom: 1rem;
 }
 
-form {
-  flex: 1;
-  min-width: 280px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 25px;
-  background-color: white;
-  border: 1px solid #dce3ec;
-  border-radius: 8px;
-  box-shadow: 0px 2px 6px #d5dbe4;
+/* Notices */
+.notice {
+  background: var(--surface);
+  border: 1px solid var(--silver);
+  border-left: 5px solid var(--tan);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1rem;
 }
 
-.form-title {
-  color: #173d75;
-  font-size: 22px;
-  margin-bottom: 5px;
+.notice h3 {
+  margin: 0 0 0.25rem 0;
 }
 
-form label {
+.meta {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.tag {
+  background: var(--green);
+  color: var(--white);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.85rem;
   font-weight: bold;
-  font-size: 14px;
-  color: #173d75;
+}
+
+.categories li {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+/* Table */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: var(--surface);
+}
+caption {
+  text-align: left;
+  font-weight: bold;
+  color: var(--navy);
+  padding-bottom: 0.5rem;
+}
+th,
+td {
+  border: 1px solid var(--silver);
+  padding: 0.5rem;
+  text-align: left;
+}
+th {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* Form */
+label {
+  font-weight: bold;
+  color: var(--navy);
 }
 
 input,
+select,
 textarea {
   width: 100%;
-  padding: 10px;
-  border: 1px solid #cbd3df;
-  border-radius: 5px;
-  font-size: 15px;
+  padding: 0.5rem;
+  border: 1px solid var(--silver);
+  border-radius: 4px;
+  font: inherit;
 }
-
 input:focus,
+select:focus,
 textarea:focus {
-  outline: none;
-  border: 1px solid #173d75;
+  outline: 3px solid var(--flag-blue);
 }
 
-textarea {
-  flex: 1;
-  min-height: 120px;
-  resize: vertical;
-}
-
-.btn {
-  margin-top: 5px;
-  padding: 12px;
-  background-color: #173d75;
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
-  border: none;
-  border-radius: 5px;
+button {
+  background: var(--navy);
+  color: var(--white);
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0.6rem 1.25rem;
+  font: inherit;
   cursor: pointer;
 }
-
-.btn:hover {
-  background-color: #0f2b55;
+button:hover {
+  background: var(--flag-red);
 }
 
+/* Footer */
 footer {
-  padding: 20px;
+  background: var(--navy);
+  color: var(--white);
+  border-top: 5px solid var(--yellow);
   text-align: center;
-  background-color: #173d75;
-  color: white;
+  padding: 1rem;
 }
-
-.footer {
-  color: white;
-  font-size: 18px;
+footer p {
+  margin: 0.2rem 0;
+}
+footer p:last-child {
+  color: var(--yellow);
 }

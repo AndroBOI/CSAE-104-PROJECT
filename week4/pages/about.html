@@ -1,114 +1,83 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About | University of Luzon Notice Board</title>
-    <link rel="stylesheet" href="../styles/styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | East Central Elementary School</title>
+    <link rel="stylesheet" href="../styles.css" />
   </head>
-
   <body data-base="../">
-    <div class="top-bar">
-      <div class="container top-bar-content">
-        <p>University of Luzon, Dagupan City</p>
-        <p>
-          Official Campus Notice Board |
-          <span id="authUser">Guest</span> |
-          <a id="authNavLink" href="signin.html?screen=login">Sign In</a>
-        </p>
+    <div class="layout">
+      <div class="masthead">
+        <div class="top-bar">
+          <p>East Central Elementary School</p>
+          <p>
+            <span id="authUser">Guest</span> |
+            <a id="authNavLink" href="signin.html?screen=login">Sign In</a>
+          </p>
+        </div>
+
+        <header id="top">
+          <div class="header-top">
+            <a href="../week4.html">
+              <img
+                src="../../images/east-central-logo.png"
+                alt="East Central Elementary School logo"
+                class="logo"
+              />
+            </a>
+            <div class="school-name">
+              <h1>Campus Notices</h1>
+              <p>East Central Elementary School</p>
+            </div>
+          </div>
+          <nav aria-label="Main">
+            <ul>
+              <li><a href="../week4.html#notices">Notices</a></li>
+              <li><a href="../week4.html#deadlines">Deadlines</a></li>
+              <li><a href="../week4.html#submit">Post a notice</a></li>
+              <li><a class="active" href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </header>
       </div>
+
+      <section class="page-banner">
+        <p class="kicker">About us</p>
+        <h2>About East Central Elementary School</h2>
+      </section>
+
+      <main>
+        <section class="panel">
+          <h2>Our school</h2>
+          <p>
+            East Central Elementary School has served its community since 1932.
+            Our teachers, pupils and parents work together to build a caring
+            place to learn.
+          </p>
+          <p>
+            The Campus Notices board is where the school shares announcements,
+            events and important dates so that everyone stays informed.
+          </p>
+        </section>
+
+        <section class="values">
+          <h2>Our core values</h2>
+          <ul>
+            <li>Maka-Diyos</li>
+            <li>Makatao</li>
+            <li>Makakalikasan</li>
+            <li>Makabansa</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        <p>East Central Elementary School</p>
+        <p>Since 1932</p>
+      </footer>
     </div>
-
-    <header>
-      <div class="container header-content">
-        <img
-          class="logo"
-          src="../images/ul-logo.png"
-          alt="University of Luzon logo"
-        />
-        <div>
-          <p class="school-name">University of Luzon</p>
-          <p class="school-place">Dagupan City</p>
-        </div>
-      </div>
-    </header>
-
-    <nav>
-      <div class="container nav-content">
-        <a href="../week4.html">Home</a>
-        <a href="notices.html">Notices</a>
-        <a href="post-notice.html">Post Notice</a>
-        <a class="active" href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </nav>
-
-    <section class="page-banner">
-      <div class="container">
-        <h1>About</h1>
-        <p>Learn more about the campus notice board.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container two-columns">
-        <div class="about-text">
-          <p>
-            The University of Luzon Notice Board is a simple place for students,
-            faculty, and staff to share and read campus announcements.
-          </p>
-          <p>
-            Instead of checking many different places, everyone can find the
-            latest updates here, from academic reminders to campus events.
-          </p>
-          <p>
-            Our goal is to keep communication across the campus clear,
-            organized, and easy to access.
-          </p>
-        </div>
-
-        <aside class="sidebar">
-          <div class="side-box">
-            <h3>Our Purpose</h3>
-            <p>Make campus communication clear and easy for everyone.</p>
-          </div>
-          <div class="side-box">
-            <h3>Who Can Use It</h3>
-            <p>Students, faculty, and staff of the university.</p>
-          </div>
-          <div class="side-box">
-            <h3>What You Can Find</h3>
-            <p>Academic reminders, events, and general announcements.</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <footer>
-      <div class="container footer-content">
-        <div class="footer-box">
-          <h3>University of Luzon</h3>
-          <p>Dagupan City</p>
-          <p>Campus Notice Board</p>
-        </div>
-        <div class="footer-box">
-          <h3>Quick Links</h3>
-          <a href="../week4.html">Home</a>
-          <a href="notices.html">Notices</a>
-          <a href="post-notice.html">Post Notice</a>
-          <a href="about.html">About</a>
-          <a href="contact.html">Contact</a>
-        </div>
-        <div class="footer-box">
-          <h3>Contact</h3>
-          <p>info@example.com</p>
-          <p>(000) 000-0000</p>
-        </div>
-      </div>
-      <div class="copyright">
-        &copy; 2027 University of Luzon, Dagupan City. All Rights Reserved.
-      </div>
-    </footer>
 
     <script src="../scripts/app.js"></script>
   </body>

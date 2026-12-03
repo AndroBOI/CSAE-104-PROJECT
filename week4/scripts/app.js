@@ -10,6 +10,8 @@ const redirectText = document.querySelector("#redirectText");
 const authNavLink = document.querySelector("#authNavLink");
 const authUser = document.querySelector("#authUser");
 
+const SPLASH_TIME = 1500;
+
 const base = document.body.dataset.base || "";
 const HOME = base + "week4.html";
 const SIGNIN = (base ? "" : "pages/") + "signin.html?screen=login";
@@ -83,7 +85,7 @@ if (mainSite) {
     setTimeout(() => {
       reveal();
       sessionStorage.setItem("siteEntered", "1");
-    }, 100);
+    }, SPLASH_TIME);
   }
 } else if (document.querySelector("#login")) {
   const user = getCurrentUser();

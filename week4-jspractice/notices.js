@@ -12,7 +12,7 @@ export const notices = [
   {
     id: 3,
     title: "Programming contest",
-    message: "Sign up at the school office by Monday.",
+    message: "Sign up at the CCS office by Monday.",
   },
   {
     id: 4,

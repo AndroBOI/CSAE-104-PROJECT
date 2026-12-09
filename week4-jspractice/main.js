@@ -29,11 +29,7 @@ console.log(total);
 const notice = { id: 1, title: "Library hours", pinned: false };
 const { title } = notice;
 const pinnedNotice = { ...notice, pinned: true };
-console.log(title);
 console.log(notice, pinnedNotice);
-
-// Step 8: modules
-console.log(notices);
 
 // Step 9: render with the DOM
 const list = document.querySelector("#list");

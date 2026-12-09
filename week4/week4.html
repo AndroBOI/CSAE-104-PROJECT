@@ -7,26 +7,13 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body data-base="">
-    <section id="splash" class="splash">
-      <img
-        class="splash-logo"
-        src="../images/east-central-logo.png"
-        alt="East Central Elementary School logo"
-      />
-      <p class="splash-title">East Central Elementary School</p>
-      <p class="splash-sub">Campus Notices</p>
-      <div class="loader"></div>
-    </section>
-
-    <div id="mainSite" class="layout has-sidebar hidden">
+    <div class="layout has-sidebar">
       <div class="masthead">
         <div class="top-bar">
           <p>East Central Elementary School</p>
           <p>
-            <span id="authUser">Guest</span> |
-            <a id="authNavLink" href="pages/signin.html?screen=login"
-              >Sign In</a
-            >
+            <span id="welcome"></span>
+            <button id="logout" type="button">Log out</button>
           </p>
         </div>
 
@@ -198,7 +185,7 @@
       </footer>
     </div>
 
-    <script src="scripts/app.js"></script>
+    <script src="scripts/session.js"></script>
     <script type="module" src="scripts/main.js"></script>
   </body>
 </html>

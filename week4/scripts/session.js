@@ -1,0 +1,12 @@
+const base = document.body.dataset.base || "";
+const user = JSON.parse(sessionStorage.getItem("user") || "null");
+
+if (!user) {
+  location.href = base + "splash.html";
+} else {
+  document.querySelector("#welcome").textContent = `Hello, ${user.name}`;
+  document.querySelector("#logout").addEventListener("click", () => {
+    sessionStorage.removeItem("user");
+    location.href = base + "splash.html";
+  });
+}

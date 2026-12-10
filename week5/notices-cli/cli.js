@@ -11,9 +11,7 @@ function writeNotices(notices) {
 const [command, title, message] = process.argv.slice(2);
 
 if (command === "list") {
-  readNotices().forEach((n) =>
-    console.log(`${n.id}. ${n.title}: ${n.message}`),
-  );
+  readNotices().forEach((n) => console.log(`${n.id}. ${n.title}: ${n.message}`));
 } else if (command === "add") {
   if (!title || !message) {
     console.log('Usage: node cli.js add "Title" "Message"');

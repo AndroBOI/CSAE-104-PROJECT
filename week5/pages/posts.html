@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Posts | East Central Elementary School</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <div class="masthead">
+        <div class="top-bar">
+          <p>East Central Elementary School</p>
+        </div>
+
+        <header id="top">
+          <div class="header-top">
+            <a href="../week5.html">
+              <img
+                src="../../images/east-central-logo.png"
+                alt="East Central Elementary School logo"
+                class="logo"
+              />
+            </a>
+            <div class="school-name">
+              <h1>Campus Notices</h1>
+              <p>East Central Elementary School</p>
+            </div>
+          </div>
+          <nav aria-label="Main">
+            <ul>
+              <li><a href="../week5.html#notices">Notices</a></li>
+              <li><a href="../week5.html#deadlines">Deadlines</a></li>
+              <li><a href="../week5.html#submit">Post a notice</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a class="active" href="posts.html">Posts</a></li>
+            </ul>
+          </nav>
+        </header>
+      </div>
+
+      <section class="page-banner">
+        <p class="kicker">From the web</p>
+        <h2>Community posts</h2>
+      </section>
+
+      <main>
+        <section>
+          <div class="search-box">
+            <label for="search">Search posts</label>
+            <input
+              type="search"
+              id="search"
+              placeholder="Search by title..."
+              autocomplete="off"
+            />
+          </div>
+
+          <p id="status" class="status" role="status"></p>
+          <div class="notices" id="posts"></div>
+          <p id="empty" class="empty-note hidden">No posts found.</p>
+        </section>
+      </main>
+
+      <footer>
+        <p>East Central Elementary School</p>
+        <p>Since 1932</p>
+      </footer>
+    </div>
+
+    <script src="../scripts/posts.js"></script>
+  </body>
+</html>

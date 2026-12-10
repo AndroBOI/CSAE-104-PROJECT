@@ -21,9 +21,15 @@ async function loadPosts() {
     render(allPosts);
   } catch (err) {
     console.error(err);
-    statusEl.textContent =
-      "Sorry, the posts could not be loaded. Please try again.";
+    statusEl.textContent = "Sorry, the posts could not be loaded. Please try again.";
   }
 }
 
 loadPosts();
+
+const search = document.querySelector("#search");
+
+search.addEventListener("input", () => {
+  const text = search.value.toLowerCase();
+  render(allPosts.filter((p) => p.title.toLowerCase().includes(text)));
+});

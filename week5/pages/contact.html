@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | East Central Elementary School</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body data-base="../">
+    <div class="layout">
+      <div class="masthead">
+        <div class="top-bar">
+          <p>East Central Elementary School</p>
+          <p>
+            <span id="welcome"></span>
+            <button id="logout" type="button">Log out</button>
+          </p>
+        </div>
+
+        <header id="top">
+          <div class="header-top">
+            <a href="../week5.html">
+              <img
+                src="../../images/east-central-logo.png"
+                alt="East Central Elementary School logo"
+                class="logo"
+              />
+            </a>
+            <div class="school-name">
+              <h1>Campus Notices</h1>
+              <p>East Central Elementary School</p>
+            </div>
+          </div>
+          <nav aria-label="Main">
+            <ul>
+              <li><a href="../week5.html#notices">Notices</a></li>
+              <li><a href="../week5.html#deadlines">Deadlines</a></li>
+              <li><a href="../week5.html#submit">Post a notice</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a class="active" href="contact.html">Contact</a></li>
+              <li><a href="posts.html">Posts</a></li>
+            </ul>
+          </nav>
+        </header>
+      </div>
+
+      <section class="page-banner">
+        <p class="kicker">Get in touch</p>
+        <h2>Contact us</h2>
+      </section>
+
+      <main>
+        <div class="two-col">
+          <section class="panel">
+            <h2>School office</h2>
+            <p>East Central Elementary School</p>
+            <p>Address: your school address here</p>
+            <p>Email: info@example.com</p>
+            <p>Phone: (000) 000-0000</p>
+            <p>Office hours: Monday to Friday, 8 AM to 5 PM</p>
+          </section>
+
+          <section class="panel">
+            <h2>Send a message</h2>
+            <form action="#" method="post">
+              <p>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" required />
+              </p>
+              <p>
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" required />
+              </p>
+              <p>
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </p>
+              <button type="submit">Send message</button>
+            </form>
+          </section>
+        </div>
+      </main>
+
+      <footer>
+        <p>East Central Elementary School</p>
+        <p>Since 1932</p>
+      </footer>
+    </div>
+
+    <script src="../scripts/session.js"></script>
+  </body>
+</html>

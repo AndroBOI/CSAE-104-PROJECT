@@ -7,7 +7,6 @@ export const notices = [
     dateText: "12 October 2026",
     category: "academic",
     label: "Academic",
-    featured: true,
   },
   {
     id: 2,

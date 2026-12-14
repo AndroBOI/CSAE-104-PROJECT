@@ -105,6 +105,11 @@ h1 {
   color: #fff;
 }
 
+.guest {
+  display: block;
+  margin-top: 0.6rem;
+}
+
 form {
   text-align: left;
   display: grid;

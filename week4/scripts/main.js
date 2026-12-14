@@ -46,3 +46,44 @@ search.addEventListener("input", () => {
   const matches = notices.filter((n) => n.title.toLowerCase().includes(text));
   render(matches);
 });
+
+// A new notice is added to the page only. It is gone after a refresh, because
+// nothing saves it yet.
+const form = document.querySelector("#submit form");
+let nextId = Math.max(0, ...notices.map((n) => n.id)) + 1;
+
+const formatDate = (iso) =>
+  new Date(iso + "T00:00:00").toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const f = form.elements;
+  const title = f.title.value.trim();
+  const message = f.message.value.trim();
+  if (title === "" || message === "") return;
+
+  const category = f.category.value;
+  const date = f.date.value || new Date().toLocaleDateString("en-CA");
+
+  notices.unshift({
+    id: nextId++,
+    title,
+    message,
+    date,
+    dateText: formatDate(date),
+    category,
+    label: category.charAt(0).toUpperCase() + category.slice(1),
+  });
+
+  form.reset();
+  search.value = "";
+  render(notices);
+  list.firstElementChild.scrollIntoView({
+    behavior: "smooth",
+    block: "center",
+  });
+});

@@ -1,8 +1,19 @@
-import { notices } from "./notices.js";
-
 const list = document.querySelector("#list");
 const search = document.querySelector("#search");
 const empty = document.querySelector("#empty");
+const statusEl = document.querySelector("#status");
+const form = document.querySelector("#submit form");
+
+let notices = [];
+let nextId = 1;
+let loaded = false;
+
+const formatDate = (iso) =>
+  new Date(iso + "T00:00:00").toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
 
 const createNotice = (n) => {
   const article = document.createElement("article");
@@ -39,10 +50,61 @@ function render(items) {
   empty.classList.toggle("hidden", items.length > 0);
 }
 
-render(notices);
+// Lab 5: the notices now arrive with fetch, as they will from a real server later.
+async function loadNotices() {
+  statusEl.textContent = "Loading notices...";
+  try {
+    const res = await fetch("notices.json");
+    if (!res.ok) throw new Error(`Server answered ${res.status}`);
+    notices = await res.json();
+    nextId = Math.max(0, ...notices.map((n) => n.id)) + 1;
+    loaded = true;
+    statusEl.textContent = "";
+    render(notices);
+  } catch (err) {
+    console.error(err);
+    statusEl.textContent =
+      "Sorry, the notices could not be loaded. Please try again.";
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "Try again";
+    retry.addEventListener("click", loadNotices);
+    statusEl.append(" ", retry);
+  }
+}
 
 search.addEventListener("input", () => {
+  if (!loaded) return;
   const text = search.value.toLowerCase();
-  const matches = notices.filter((n) => n.title.toLowerCase().includes(text));
-  render(matches);
+  render(notices.filter((n) => n.title.toLowerCase().includes(text)));
 });
+
+// A new notice is added to the page only. It is gone after a refresh, because
+// nothing saves it yet. Lab 6 fixes that with an API.
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const f = form.elements;
+  const title = f.title.value.trim();
+  const message = f.message.value.trim();
+  if (title === "" || message === "") return;
+
+  const category = f.category.value;
+  const date = f.date.value || new Date().toLocaleDateString("en-CA");
+
+  notices.unshift({
+    id: nextId++,
+    title,
+    message,
+    date,
+    dateText: formatDate(date),
+    category,
+    label: category.charAt(0).toUpperCase() + category.slice(1),
+  });
+
+  form.reset();
+  search.value = "";
+  render(notices);
+  list.firstElementChild.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+loadNotices();

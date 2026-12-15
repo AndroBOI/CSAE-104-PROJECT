@@ -9,9 +9,6 @@ if (user) {
   }, 2000);
 
   document.querySelector("#guest").addEventListener("click", () => {
-    sessionStorage.setItem(
-      "user",
-      JSON.stringify({ name: "Guest", guest: true }),
-    );
+    sessionStorage.setItem("user", JSON.stringify({ name: "Guest", guest: true }));
   });
 }

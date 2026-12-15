@@ -104,7 +104,6 @@ h1 {
   border-color: #fff;
   color: #fff;
 }
-
 .guest {
   display: block;
   margin-top: 0.6rem;
@@ -140,4 +139,90 @@ input:focus {
   color: var(--green);
   min-height: 1.2em;
   margin: 0;
+}
+
+/* ---------- Dark mode (set by scripts/theme.js) ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0e1220;
+  --text: #e6e9f2;
+  --border: #39415c;
+}
+
+:root[data-theme="dark"] main {
+  background: #1a1f33;
+}
+
+:root[data-theme="dark"] .splash {
+  background: #0b0f26;
+}
+
+:root[data-theme="dark"] .splash main {
+  background: transparent;
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] label {
+  color: #c9d6f5;
+}
+
+:root[data-theme="dark"] .splash h1 {
+  color: #fff;
+}
+
+:root[data-theme="dark"] main p a {
+  color: #7db4ee;
+}
+
+:root[data-theme="dark"] body:not(.splash) .btn:not(.alt) {
+  background: #2d66a8;
+  border-color: #2d66a8;
+  color: #fff;
+}
+
+:root[data-theme="dark"] body:not(.splash) .btn.alt {
+  color: #c9d6f5;
+  border-color: #7db4ee;
+}
+
+:root[data-theme="dark"] .error {
+  color: #ff8a8f;
+}
+
+:root[data-theme="dark"] .ok {
+  color: #8bd07f;
+}
+
+:root[data-theme="dark"] input {
+  background: #0e1220;
+  color: var(--text);
+}
+
+:root[data-theme="dark"] input:focus {
+  outline-color: var(--accent);
+}
+
+.theme-fixed {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid var(--brand);
+  border-radius: 6px;
+  color: var(--brand);
+}
+.splash .theme-fixed,
+:root[data-theme="dark"] .theme-fixed {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.theme-fixed:hover,
+.splash .theme-fixed:hover,
+:root[data-theme="dark"] .theme-fixed:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--brand);
 }

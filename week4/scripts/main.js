@@ -82,8 +82,5 @@ form.addEventListener("submit", (event) => {
   form.reset();
   search.value = "";
   render(notices);
-  list.firstElementChild.scrollIntoView({
-    behavior: "smooth",
-    block: "center",
-  });
+  list.firstElementChild.scrollIntoView({ behavior: "smooth", block: "center" });
 });

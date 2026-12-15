@@ -579,3 +579,61 @@ footer p:last-child {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+
+/* ---------- Dark mode (set by scripts/theme.js) ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --brand-dark: #0b0f2e;
+  --brand-soft: #232c52;
+  --surface: #1a1f33;
+  --page: #0e1220;
+  --text: #e6e9f2;
+  --border: #39415c;
+  --shadow: #04060d;
+  --flag-blue: #7db4ee;
+}
+
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] label,
+:root[data-theme="dark"] .values li,
+:root[data-theme="dark"] .side-nav a {
+  color: #c9d6f5;
+}
+
+:root[data-theme="dark"] .hero h2,
+:root[data-theme="dark"] .page-banner h2 {
+  color: white;
+}
+
+:root[data-theme="dark"] .categories li {
+  color: #8bd07f;
+}
+
+:root[data-theme="dark"] .tag-academic {
+  background: #2d66a8;
+}
+
+:root[data-theme="dark"] .tag-event {
+  background: #437b39;
+}
+
+:root[data-theme="dark"] .tag-general {
+  background: #8a6a3a;
+}
+
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea {
+  background: #0e1220;
+  color: var(--text);
+}
+
+:root[data-theme="dark"] input:focus,
+:root[data-theme="dark"] select:focus,
+:root[data-theme="dark"] textarea:focus {
+  outline-color: var(--accent);
+}
+
+#themeToggle {
+  cursor: pointer;
+}
